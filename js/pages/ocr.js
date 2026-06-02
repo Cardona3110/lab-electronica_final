@@ -27,7 +27,7 @@ const PageOcr = (() => {
                             </div>
                             <div class="form-group">
                                 <label class="form-label" for="ocr-file">Imagen escaneada o fotografiada</label>
-                                <input id="ocr-file" type="file" class="input" accept="image/png,image/jpeg,image/jpg,image/webp,image/tiff" />
+                                <input id="ocr-file" type="file" class="input" accept="image/png,image/jpeg,image/jpg,image/webp,image/tiff,application/pdf,.pdf" />
                             </div>
                         </div>
                         <div class="flex justify-end gap-3">

@@ -175,14 +175,14 @@ function pdfControlAcceso(PDO $db, int $id): never
         $firmaCell = firmaImgHtml($reg['firma_img'] ?? '')
                    ?: htmlspecialchars($reg['firma'] ?? '');
         $html .= '<tr>
-            <td>' . htmlspecialchars($reg['fecha']          ?? '') . '</td>
-            <td>' . htmlspecialchars($reg['nombre_usuario'] ?? '') . '</td>
-            <td>' . htmlspecialchars($reg['cargo']          ?? '') . '</td>
-            <td>' . htmlspecialchars($reg['motivo']         ?? '') . '</td>
-            <td>' . htmlspecialchars($reg['hora_ingreso']   ?? '') . '</td>
-            <td>' . htmlspecialchars($reg['hora_salida']    ?? '') . '</td>
-            <td>' . $firmaCell                                     . '</td>
-            <td>' . htmlspecialchars($reg['observaciones']  ?? '') . '</td>
+            <td width="9%">'  . htmlspecialchars($reg['fecha']          ?? '') . '</td>
+            <td width="16%">' . htmlspecialchars($reg['nombre_usuario'] ?? '') . '</td>
+            <td width="16%">' . htmlspecialchars($reg['cargo']          ?? '') . '</td>
+            <td width="18%">' . htmlspecialchars($reg['motivo']         ?? '') . '</td>
+            <td width="8%">'  . htmlspecialchars($reg['hora_ingreso']   ?? '') . '</td>
+            <td width="8%">'  . htmlspecialchars($reg['hora_salida']    ?? '') . '</td>
+            <td width="12%">' . $firmaCell                                     . '</td>
+            <td width="13%">' . htmlspecialchars($reg['observaciones']  ?? '') . '</td>
         </tr>';
     }
     $html .= '</tbody></table>';
@@ -251,12 +251,12 @@ function pdfControlAsistencia(PDO $db, int $id): never
         $firmaCell = firmaImgHtml($reg['firma_img'] ?? '')
                    ?: htmlspecialchars($reg['firma'] ?? '');
         $html .= '<tr>
-            <td>' . htmlspecialchars($reg['fecha']             ?? '') . '</td>
-            <td>' . htmlspecialchars($reg['nombres_apellidos'] ?? '') . '</td>
-            <td>' . htmlspecialchars($reg['programa_empresa']  ?? '') . '</td>
-            <td>' . htmlspecialchars($tipo)                           . '</td>
-            <td>' . htmlspecialchars($reg['correo']            ?? '') . '</td>
-            <td>' . $firmaCell                                        . '</td>
+            <td width="9%">'  . htmlspecialchars($reg['fecha']             ?? '') . '</td>
+            <td width="22%">' . htmlspecialchars($reg['nombres_apellidos'] ?? '') . '</td>
+            <td width="20%">' . htmlspecialchars($reg['programa_empresa']  ?? '') . '</td>
+            <td width="14%">' . htmlspecialchars($tipo)                           . '</td>
+            <td width="22%">' . htmlspecialchars($reg['correo']            ?? '') . '</td>
+            <td width="13%">' . $firmaCell                                        . '</td>
         </tr>';
     }
 
@@ -322,12 +322,12 @@ function pdfEntrenamiento(PDO $db, int $id): never
                 ? ($calLabels[(int)$item['calificacion']] ?? '')
                 : '';
             $out .= '<tr>
-                <td>' . htmlspecialchars($item['tema']          ?? '') . '</td>
-                <td>' . htmlspecialchars($item['subtemas']       ?? '') . '</td>
-                <td>' . htmlspecialchars($item['fecha_hora']     ?? '') . '</td>
-                <td style="text-align:center">' . htmlspecialchars((string)($item['duracion_horas'] ?? '')) . '</td>
-                <td>' . htmlspecialchars($item['responsable']    ?? '') . '</td>
-                <td style="text-align:center">' . htmlspecialchars($cal) . '</td>
+                <td width="20%">' . htmlspecialchars($item['tema']          ?? '') . '</td>
+                <td width="25%">' . htmlspecialchars($item['subtemas']       ?? '') . '</td>
+                <td width="15%">' . htmlspecialchars($item['fecha_hora']     ?? '') . '</td>
+                <td width="8%" style="text-align:center">' . htmlspecialchars((string)($item['duracion_horas'] ?? '')) . '</td>
+                <td width="17%">' . htmlspecialchars($item['responsable']    ?? '') . '</td>
+                <td width="15%" style="text-align:center">' . htmlspecialchars($cal) . '</td>
             </tr>';
         }
         $out .= '<tr bgcolor="#fee2e2" style="color:#111827; font-weight:bold">
@@ -430,8 +430,8 @@ function pdfPrestamos(PDO $db, int $id): never
         </thead><tbody>';
     foreach ($solicitantes as $s) {
         $html .= '<tr>
-            <td>' . htmlspecialchars($s['cedula_codigo']     ?? '') . '</td>
-            <td>' . htmlspecialchars($s['nombres_apellidos'] ?? '') . '</td>
+            <td width="30%">' . htmlspecialchars($s['cedula_codigo']     ?? '') . '</td>
+            <td width="70%">' . htmlspecialchars($s['nombres_apellidos'] ?? '') . '</td>
         </tr>';
     }
     $html .= '</tbody></table>';
@@ -450,10 +450,10 @@ function pdfPrestamos(PDO $db, int $id): never
         </thead><tbody>';
     foreach ($items as $item) {
         $html .= '<tr>
-            <td>' . htmlspecialchars($item['descripcion']       ?? '') . '</td>
-            <td>' . htmlspecialchars($item['marca']             ?? '') . '</td>
-            <td>' . htmlspecialchars($item['modelo_version']    ?? '') . '</td>
-            <td>' . htmlspecialchars($item['numero_inventario'] ?? '') . '</td>
+            <td width="40%">' . htmlspecialchars($item['descripcion']       ?? '') . '</td>
+            <td width="20%">' . htmlspecialchars($item['marca']             ?? '') . '</td>
+            <td width="20%">' . htmlspecialchars($item['modelo_version']    ?? '') . '</td>
+            <td width="20%">' . htmlspecialchars($item['numero_inventario'] ?? '') . '</td>
         </tr>';
     }
     $html .= '</tbody></table>';
