@@ -1,0 +1,36 @@
+# ══════════════════════════════════════════
+#  .htaccess para la carpeta /api
+#  Protege archivos sensibles y configura CORS
+# ══════════════════════════════════════════
+
+# Denegar acceso directo a archivos de configuración
+<FilesMatch "^(database\.php|response\.php)$">
+    Order allow,deny
+    Deny from all
+</FilesMatch>
+
+# Denegar listado de directorios
+Options -Indexes
+
+# Solo permitir GET, POST, PUT, DELETE, OPTIONS
+<LimitExcept GET POST PUT DELETE OPTIONS>
+    Order allow,deny
+    Deny from all
+</LimitExcept>
+
+# Headers de seguridad
+<IfModule mod_headers.c>
+    Header always set X-Content-Type-Options "nosniff"
+    Header always set X-Frame-Options "DENY"
+    Header always set X-XSS-Protection "1; mode=block"
+    Header always set Referrer-Policy "strict-origin-when-cross-origin"
+</IfModule>
+
+# Habilitar mod_rewrite para URLs limpias (opcional)
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+    RewriteBase /lab-electronica/api/
+
+    # Bloquear acceso a vendor/ desde web (seguridad)
+    RewriteRule ^vendor/ - [F,L]
+</IfModule>

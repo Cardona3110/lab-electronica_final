@@ -1,0 +1,107 @@
+/* ══════════════════════════════════════════
+   DESIGN TOKENS – variables globales
+   Modifica aquí para cambiar todo el tema
+══════════════════════════════════════════ */
+
+:root {
+    /* ── Paleta de colores ── */
+    --color-primary:        #dc2626;
+    --color-primary-dark:   #b91c1c;
+    --color-primary-light:  #fef2f2;
+    --color-primary-mid:    #fee2e2;
+
+    --color-white:          #ffffff;
+    --color-gray-50:        #f9fafb;
+    --color-gray-100:       #f3f4f6;
+    --color-gray-200:       #e5e7eb;
+    --color-gray-300:       #d1d5db;
+    --color-gray-400:       #9ca3af;
+    --color-gray-500:       #6b7280;
+    --color-gray-600:       #4b5563;
+    --color-gray-700:       #374151;
+    --color-gray-800:       #1f2937;
+    --color-gray-900:       #111827;
+
+    /* Accents */
+    --color-blue:           #3b82f6;
+    --color-blue-dark:      #2563eb;
+    --color-green:          #22c55e;
+    --color-green-dark:     #16a34a;
+    --color-purple:         #a855f7;
+    --color-purple-dark:    #9333ea;
+    --color-orange:         #f97316;
+    --color-orange-dark:    #ea580c;
+
+    /* Semánticos */
+    --color-success:        #16a34a;
+    --color-warning:        #d97706;
+    --color-danger:         #dc2626;
+    --color-info:           #2563eb;
+
+    /* ── Tipografía ── */
+    --font-family:          system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+    --font-size-base:       16px;
+    --font-size-xs:         0.75rem;
+    --font-size-sm:         0.875rem;
+    --font-size-md:         1rem;
+    --font-size-lg:         1.125rem;
+    --font-size-xl:         1.25rem;
+    --font-size-2xl:        1.5rem;
+    --font-size-3xl:        1.875rem;
+
+    --font-weight-normal:   400;
+    --font-weight-medium:   500;
+    --font-weight-semibold: 600;
+    --font-weight-bold:     700;
+
+    --line-height-tight:    1.25;
+    --line-height-normal:   1.5;
+    --line-height-relaxed:  1.75;
+
+    /* ── Espaciado ── */
+    --space-1:  0.25rem;
+    --space-2:  0.5rem;
+    --space-3:  0.75rem;
+    --space-4:  1rem;
+    --space-5:  1.25rem;
+    --space-6:  1.5rem;
+    --space-8:  2rem;
+    --space-10: 2.5rem;
+    --space-12: 3rem;
+    --space-16: 4rem;
+
+    /* ── Bordes y radios ── */
+    --radius-sm:   0.25rem;
+    --radius-md:   0.375rem;
+    --radius-lg:   0.5rem;
+    --radius-xl:   0.625rem;
+    --radius-2xl:  1rem;
+    --radius-3xl:  1.5rem;
+    --radius-full: 9999px;
+
+    --border-color:         var(--color-gray-200);
+    --border-color-dark:    var(--color-gray-800);
+    --border-width:         1px;
+
+    /* ── Sombras ── */
+    --shadow-sm:  0 1px 2px rgba(0, 0, 0, 0.05);
+    --shadow-md:  0 1px 3px rgba(0, 0, 0, 0.10), 0 1px 2px rgba(0, 0, 0, 0.06);
+    --shadow-lg:  0 4px 6px rgba(0, 0, 0, 0.07), 0 2px 4px rgba(0, 0, 0, 0.06);
+    --shadow-xl:  0 10px 15px rgba(0, 0, 0, 0.08), 0 4px 6px rgba(0, 0, 0, 0.05);
+    --shadow-2xl: 0 20px 40px rgba(0, 0, 0, 0.12);
+
+    /* ── Transiciones ── */
+    --transition-fast:   0.15s ease;
+    --transition-normal: 0.25s ease;
+    --transition-slow:   0.35s ease;
+
+    /* ── Sidebar ── */
+    --sidebar-width:           16rem;
+    --sidebar-width-collapsed: 5rem;
+
+    /* ── Z-index ── */
+    --z-sidebar:  10;
+    --z-topbar:   20;
+    --z-modal:    100;
+    --z-toast:    200;
+}

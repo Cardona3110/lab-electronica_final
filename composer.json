@@ -1,0 +1,16 @@
+{
+    "name": "univalle/lab-electronica",
+    "description": "Sistema de Gestión – Laboratorio de Electrónica, Universidad del Valle",
+    "type": "project",
+    "require": {
+        "php": ">=8.0",
+        "tecnickcom/tcpdf": "^6.7"
+    },
+    "config": {
+        "optimize-autoloader": true,
+        "preferred-install": "dist",
+        "sort-packages": true
+    },
+    "minimum-stability": "stable",
+    "prefer-stable": true
+}
